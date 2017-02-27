@@ -60,7 +60,7 @@ Some devices have programs or settings that may prevent your notifications from 
     Please restart your device (switch it off and back on)
     Enter your 'Diet Diary' app
 
-That should get your reminders up and running again. If you did not get your next reminder please contact us at canyapan@gmail.com and we will assist you.
+That should get your reminders up and running again. If you did not get your next reminder please contact me at canyapan@gmail.com and I will try to assist you.
 
 ### License
 
