@@ -43,7 +43,7 @@ Some devices have programs or settings that may prevent your notifications from 
 	Then go to your device settings and tap on 'Permissions'
 	Tap 'Autostart' and turn on ‘Allow’ for 'Diet Diary'.
 
-#### I Have A OnePlus Device
+#### I Have A OnePlus
 
     Go to your device settings and tap ‘Battery’
     Tap ‘Battery Optimization’ from the top right menu icon
