@@ -2,7 +2,8 @@
 ======
 * [What is Diet Diary?](#what-is-diet-diary)
 * [What are the goals of this project?](#what-are-the-goals-of-this-project)
-* [Why did notifications stop working?](#why-did-notifications-stop-working)
+* [Why I am not receiving notifications?](#why-i-am-not-receiving-notifications)
+* [License](#license)
 
 ------
 
@@ -14,7 +15,7 @@ Diet Diary is an open-source android application to keep your daily diet.
 
 The main goal was clean and simple fast native application to help people keeping their daily diets. 
 
-### Why did notifications stop working?
+### Why I am not receiving notifications?
 
 The main reason is due to cleaning apps like Clean Master, 360 Security, CM security, Fast Booster and other similar apps. While cleaning your device, these apps terminate Diet Diary’s reminders. Here’s the only definite way to prevent these apps from interfering with Diet Diary:
 
@@ -57,4 +58,8 @@ If you have a OnePlus device, do the following:
     Tap ‘App Notifications’ and tap on Diet Diary
     Change Medisafe to ‘Priority’
 
-That should get your reminders up and running again. If you did not get your next reminder please contact us at canyapan@gmail.com and we will assist you.
+That should get your reminders up and running again. If you did not get your next reminder please contact us at canyapan@gmail.com and I will try to assist you.
+
+### License
+
+Apache License 2.0. See the [LICENSE](https://github.com/canyapan/DietDiaryApp/blob/master/LICENSE) file.
