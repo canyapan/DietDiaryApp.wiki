@@ -17,48 +17,50 @@ The main goal was clean and simple fast native application to help people keepin
 
 ### Why I am not receiving notifications?
 
-The main reason is due to cleaning apps like Clean Master, 360 Security, CM security, Fast Booster and other similar apps. While cleaning your device, these apps terminate Diet Diary’s reminders. Here’s the only definite way to prevent these apps from interfering with Diet Diary:
+Some devices have programs or settings that may prevent your notifications from appearing. Below you can find a list of devices and settings that we’ve found to possibly cause problems. Follow the steps for your device to make sure you get your reminders.
+
+#### I Have A Samsung With Smart Manager
+
+    Go to your Smart Manager app and tap on ‘Battery’
+    Under ‘App Power Saving’, tap ‘Details’
+    Tap on ‘Diet Diary’ and tap ‘Disable’
+
+#### I Have A Zenfone
+
+    Go to your ‘Asus Mobile Manager’
+    Turn on ‘Allow’ for 'Diet Diary'
+
+#### I Have A Huawei
+
+    Go to ‘Privacy and Security’ in your device settings
+    Add 'Diet Diary' to your ‘Protected Apps’
+
+#### I Have A Xiaomi
+
+    Go to your device settings and tap ‘Additional Settings’
+    Tap ‘Battery & Performance’, ‘Manage Apps Battery Usage’, ‘Choose Apps’
+    Tap on ‘Diet Diary’ and choose ‘No Restrictions’
+	Then go to your device settings and tap on 'Permissions'
+	Tap 'Autostart' and turn on ‘Allow’ for 'Diet Diary'.
+
+#### I Have A OnePlus Device
+
+    Go to your device settings and tap ‘Battery’
+    Tap ‘Battery Optimization’ from the top right menu icon
+    Select all apps and disable 'Diet Diary'
+    Then go to your device settings and tap ‘Sound and Notification’
+    Tap ‘App Notifications’ and tap on 'Diet Diary'
+    Change 'Diet Diary' to ‘Priority’
+
+#### I Have A Cleaning App Like Clean Master, 360 Security, CM security, Fast Booster Or Greenify
 
     Go to your device settings
     Tap on ‘Accessibility’
     Under ‘Services’ turn off the cleaning app
     Please restart your device (switch it off and back on)
-    Enter your Diet Diary app
+    Enter your 'Diet Diary' app
 
-If you have a Zenfone device, do the following:
-
-    Go to your ‘Asus Mobile Manager’
-    Turn on ‘Allow’ for Diet Diary
-
-If you have a Huawei device, do the following:
-
-    Go to ‘Privacy and Security’ in your device settings
-    Add Diet Diary to your ‘Protected Apps’
-
-If you have Smart Manager, do the following:
-
-    Go to your Smart Manager app and tap on ‘Battery’
-    Under ‘App Power Saving’, tap ‘Details’
-    Tap on Diet Diary and tap ‘Disable’
-
-If you have a Xiaomi device, do the following:
-
-    Go to your device settings and tap ‘Additional Settings’
-    Tap ‘Battery & Performance’, ‘Manage Apps Battery Usage’, ‘Choose Apps’
-    Tap on Diet Diary and choose ‘No Restrictions’
-	Then go to your device settings and tap on 'Permissions'
-	Tap 'Autostart' and turn on ‘Allow’ for Diet Diary
-
-If you have a OnePlus device, do the following:
-
-    Go to your device settings and tap ‘Battery’
-    Tap ‘Battery Optimization’ from the top right menu icon
-    Select all apps and disable Diet Diary
-    Then go to your device settings and tap ‘Sound and Notification’
-    Tap ‘App Notifications’ and tap on Diet Diary
-    Change Medisafe to ‘Priority’
-
-That should get your reminders up and running again. If you did not get your next reminder please contact us at canyapan@gmail.com and I will try to assist you.
+That should get your reminders up and running again. If you did not get your next reminder please contact us at canyapan@gmail.com and we will assist you.
 
 ### License
 
