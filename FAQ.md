@@ -9,17 +9,17 @@
 
 ### What is Diet Diary?
 
-Diet Diary is an open-source android application to keep your daily diet.
+Diet Diary is an open-source android application designed to keep your daily diet.
 
 ### What are the goals of this project?
 
-The main goal was clean and simple fast native application to help people keeping their daily diets. 
+The main goal was clean, simple, fast and native application to help people keeping their daily diets.
 
 ### Why I am not receiving notifications?
 
 Some devices have programs or settings that may prevent your notifications from appearing. Below you can find a list of devices and settings that we’ve found to possibly cause problems. Follow the steps for your device to make sure you get your reminders.
 
-#### I Have A Samsung With Smart Manager
+#### I Have A Samsung with Smart Manager
 
     Go to your Smart Manager app and tap on ‘Battery’
     Under ‘App Power Saving’, tap ‘Details’
@@ -40,8 +40,8 @@ Some devices have programs or settings that may prevent your notifications from 
     Go to your device settings and tap ‘Additional Settings’
     Tap ‘Battery & Performance’, ‘Manage Apps Battery Usage’, ‘Choose Apps’
     Tap on ‘Diet Diary’ and choose ‘No Restrictions’
-	Then go to your device settings and tap on 'Permissions'
-	Tap 'Autostart' and turn on ‘Allow’ for 'Diet Diary'.
+    Then go to your device settings and tap on 'Permissions'
+    Tap 'Autostart' and turn on ‘Allow’ for 'Diet Diary'.
 
 #### I Have A OnePlus
 
