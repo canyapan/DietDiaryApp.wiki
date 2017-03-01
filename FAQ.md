@@ -1,5 +1,5 @@
 # FAQ
-======
+
 * [What is Diet Diary?](#what-is-diet-diary)
 * [What are the goals of this project?](#what-are-the-goals-of-this-project)
 * [Why I am not receiving notifications?](#why-i-am-not-receiving-notifications)
